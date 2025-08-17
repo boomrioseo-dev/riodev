@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>BoomRio</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+  }
+
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("fundo2.png") center center / cover no-repeat;
+    background-color: #222; /* fallback */
+    background-attachment: fixed;
+  }
+
+  .botao {
+    display: block;
+    width: min(90vw, 500px);
+    aspect-ratio: 1080 / 1350;
+    background: url("botao.png") center center / contain no-repeat;
+    background-color: rgba(0,0,0,0.2); /* fallback */
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.15s ease, filter 0.15s ease;
+    position: relative;
+  }
+
+  .botao:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+  }
+
+  .botao:active {
+    transform: scale(0.92);
+    filter: brightness(0.85);
+  }
+
+  /* Texto invisível visualmente mas legível por leitores de tela e SEO */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+  }
+
+  @media (max-width: 400px) {
+    .botao {
+      width: 85vw;
+    }
+  }
+</style>
+</head>
+
+<body>
+  <a href="https://vwmqbf.com" target="_blank" rel="noopener noreferrer" class="botao">
+    <span class="sr-only">Clique aqui para acessar o site BoomRio</span>
+  </a>
+</body>
+</html>
